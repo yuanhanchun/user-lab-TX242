@@ -29,7 +29,7 @@ onMounted(load)
 </script>
 <template>
   <main>
-    <h1>用户管理</h1>
+    <h1>用户管理(在此维护用户信息）</h1>
     <p v-if="error" role="alert">{{ error }}</p>
     <form @submit.prevent="save">
       <label>姓名 <input v-model.trim="form.name" maxlength="50" required></label>
